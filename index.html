@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aahar Fast Food Centre</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #fdfdfd;
+      color: #333;
+    }
+    header {
+      background: #d32f2f;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    /* Logo styling */
+    header img {
+      max-height: 100px;   /* controls logo size */
+      display: block;      /* puts logo on its own line */
+      margin: 0 auto 15px; /* centers logo above text */
+    }
+    nav {
+      background: #b71c1c;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffeb3b;
+    }
+    .menu-section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .menu-section h2 {
+      border-bottom: 3px solid #d32f2f;
+      padding-bottom: 10px;
+      margin-bottom: 25px;
+      color: #d32f2f;
+      font-size: 1.6em;
+    }
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .menu-item {
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+      transition: transform 0.2s;
+    }
+    .menu-item:hover {
+      transform: translateY(-5px);
+    }
+    .menu-item h3 {
+      margin: 0;
+      font-size: 1.2em;
+      color: #444;
+    }
+    .menu-item p {
+      margin: 5px 0 0;
+      color: #666;
+    }
+    footer {
+      background: #d32f2f;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Logo line added -->
+    <img src="logo.png" alt="Aahar Fast Food Centre Logo">
+    <h1>Aahar Fast Food Centre & Caterer</h1>
+    <p>Jagtala (West), Maheshtala | Contact: 9830188224 / 9123045271 / 9231599808</p>
+  </header>
+
+  <nav>
+    <a href="#friedrice">Fried Rice</a>
+    <a href="#chowmen">Chowmen</a>
+    <a href="#biryani">Biryani</a>
+    <a href="#gravy">Gravy</a>
+    <a href="#kabab">Kabab</a>
+    <a href="#paneer">Paneer</a>
+  </nav>
+
+  <!-- Fried Rice -->
+  <section class="menu-section" id="friedrice">
+    <h2>🍚 Fried Rice</h2>
+    <div class="menu-grid">
+      <div class="menu-item"><h3>Jeera Rice</h3><p>Full ₹130 / Half ₹100</p></div>
+      <div class="menu-item"><h3>Chicken Rice</h3><p>Full ₹180 / Half ₹135</p></div>
+      <div class="menu-item"><h3>Mix Rice</h3><p>Full ₹200 / Half ₹140</p></div>
+      <div class="menu-item"><h3>Egg Prawn Rice</h3><p>Full ₹220 / Half ₹150</p></div>
+    </div>
+  </section>
+
+  <!-- Chowmen -->
+  <section class="menu-section" id="chowmen">
+    <h2>🍜 Chowmen</h2>
+    <div class="menu-grid">
+      <div class="menu-item"><h3>Veg Chow</h3><p>Full ₹130 / Half ₹100</p></div>
+      <div class="menu-item"><h3>Chicken Chow</h3><p>Full ₹180 / Half ₹135</p></div>
+    </div>
+  </section>
+
+  <!-- Biryani -->
+  <section class="menu-section" id="biryani">
+    <h2>🍲 Biryani</h2>
+    <div class="menu-grid">
+      <div class="menu-item"><h3>Chicken Biryani</h3><p>₹250</p></div>
+      <div class="menu-item"><h3>Mutton Biryani</h3><p>₹300</p></div>
+    </div>
+  </section>
+
+  <!-- Gravy -->
+  <section class="menu-section" id="gravy">
+    <h2>🥘 Gravy</h2>
+    <div class="menu-grid">
+      <div class="menu-item"><h3>Chicken Curry</h3><p>₹170</p></div>
+      <div class="menu-item"><h3>Mutton Curry</h3><p>₹300</p></div>
+    </div>
+  </section>
+
+  <!-- Kabab -->
+  <section class="menu-section" id="kabab">
+    <h2>🍖 Kabab</h2>
+    <div class="menu-grid">
+      <div class="menu-item"><h3>Chicken Champaran Handi Masala</h3><p>₹450</p></div>
+      <div class="menu-item"><h3>Mutton Champaran Handi Masala</h3><p>₹680</p></div>
+    </div>
+  </section>
+
+  <!-- Paneer -->
+  <section class="menu-section" id="paneer">
+    <h2>🧀 Paneer</h2>
+    <div class="menu-grid">
+      <div class="menu-item"><h3>Paneer Butter Masala</h3><p>₹250</p></div>
+      <div class="menu-item"><h3>Paneer Tikka Masala</h3><p>₹250</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Aahar Fast Food Centre & Caterer. All rights reserved.</p>
+  </footer>
+</body>
+</html>
